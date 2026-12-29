@@ -1,0 +1,11 @@
+# MedNexus XR — The Connected Human
+
+## Build log
+
+I’m building MedNexus XR for the PICO Space Program. I want to use XR to show how the human body’s systems work together and give learners a way to explore those relationships in 3D.
+
+## First prototype goal
+
+I’d like to start with one interaction that connects breathing and circulation. A learner would follow oxygen from the lungs into the bloodstream and see how the heart helps carry it to the rest of the body.
+
+I want to test whether someone can explain that connection in their own words after trying the interaction.
